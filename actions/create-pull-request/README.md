@@ -27,6 +27,9 @@ action then:
    PR, refreshing its title and body — and enables auto-merge when
    `auto-merge` is set.
 
+All calls go to the server the workflow runs on (`GITHUB_SERVER_URL`), so the
+token must come from that server.
+
 ## Limitations (by design)
 
 - Additions, modifications, and deletions are supported; renames become
